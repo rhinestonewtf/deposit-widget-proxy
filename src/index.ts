@@ -128,7 +128,6 @@ const ROUTES = [
   // retains a global emergency kill switch for the additive endpoints.
   ["post", "/deposits/permit/prepare"],
   ["post", "/deposits/permit"],
-  ["post", "/safe/withdraw"],
   ["post", "/polymarket/withdraw"],
   // Ramp, project-key side. A checkout mint signs a hosted URL for a
   // registered account; any bearer the browser sends is dropped, never
