@@ -77,7 +77,7 @@ Callers reach these without an API key — the proxy injects it. Everything goes
 | `POST` | `/register-managed`, `/setup-account`, `/register` |
 | `POST` | `/quotes/preview` |
 | `POST` | `/deposits/permit/prepare`, `/deposits/permit` |
-| `POST` | `/safe/withdraw`, `/polymarket/withdraw` |
+| `POST` | `/polymarket/withdraw` |
 | `POST` | `/positions/:address/unwind` |
 | `POST` | `/deposits/recover` |
 | `POST` | `/analytics/ingest-token` |
